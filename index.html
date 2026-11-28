@@ -1,11 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/Logo_white.png">
+    <link rel="stylesheet" href="styles/shared.css">
+    <link rel="stylesheet" href="styles/index.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JF Home</title>
 </head>
+    
 <body>
-<h1>Laherties Site!</h1>
+    <header> 
+        <a id="logo_link" href="index.html">
+        <img class = "logo" src="images/Logo_white.png">
+        </a>
+        <nav>
+            <ul class="nav_list">
+                <li><a href="index.html" >Home</a></li>
+                <li><a href="about.html" >About</a></li>
+                <li class="dropdown">
+                    <span class="nav_heading">Projects</span>
+                    
+                    <ul class="dropdown_menu">
+                        <li><a href="wwr.html">WWR</a></li>
+                        <li><a href="ice.html">ICE</a></li>
+                    </ul>
+                </li>
+                <li><a href="resume.html" >Resume</a></li>
+                <li><a href="contact.html" >Lets talk! </a></li>
+            </ul>
+        </nav>
+    </header> 
+    <div class="hero">
+            <img id="hero_img" src="images/hero_img.png" alt="Hero Image">
+            <h1>Welcome to the Portfolio</h1>
+    </div>
+
+
+    <footer>
+
+        <div class="footer-socials">
+        <a class="social_link" href="contact.html"><img src="images/gmail_logo.png"  alt="Gmail Logo"></a>
+        
+        <a class="social_link" href="https://www.linkedin.com/in/josephthefletcher" target="_blank"><img src="images/linkedin.jpg" alt="LinkedIn Logo"></a>
+        <a class="social_link" href="https://github.com/josephthefletcher?tab=repositories" target="_blank"><img src="images/github.jpg" alt="GitHub Logo"></a>
+        
+        <p>© 2024 JF Portfolio. All rights reserved.</p>
+        </div>
+        
+        
+    </footer>
 </body>
 </html>

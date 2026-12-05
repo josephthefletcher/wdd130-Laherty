@@ -210,9 +210,10 @@ footer *{
 
 
 .three_block_display{
+   margin: 10px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
+    gap: 1px;
     align-items: center;
     justify-items: center;
 }
@@ -236,7 +237,9 @@ footer *{
 }
 
 .container{
-  width: 90%;
+  padding: 10px;
+
+  width: 100%;
   display: block;
   align-items: center;
   justify-content:center ;

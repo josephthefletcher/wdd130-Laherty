@@ -17,15 +17,19 @@
  }
 * {
   box-sizing:border-box;
-  background: var(--background_white);
+  background-color: var(--background_white);
 }
 
-.body{
-  font-family: "Poppins", sans-serif;
+body{
 }
 
-.h1,h2{
-  font-family: "Roboto Flex", sans-serif;
+p{
+  font-family: "Brush Script MT";
+  font-size: 1.5rem;
+}
+
+.h1,h2,h3{
+  font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
 }
 
 
@@ -267,6 +271,6 @@ footer *{
 
 .three_block_title{
   text-align: center;
-  text-decoration: underline;
-  font-size: 2rem;
+  text-decoration: none;
+  font-size: 3rem;
 }
